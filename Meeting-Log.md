@@ -1,1 +1,15 @@
-wip
+**Meeting Date**
+
+Feb 5, 2026
+
+**Duration**
+
+15 minutes
+
+**Absent**
+
+N/A
+
+**Meeting Summary**
+
+This was an after class meeting to discuss the presentation and who does what. Each member took two topics from the list of required topics. On the 12th we will present the powerpoint.
