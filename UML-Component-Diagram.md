@@ -1,1 +1,1 @@
-<blockquote class="imgur-embed-pub" lang="en" data-id="9LeWUTZ" data-context="false" ><a href="//imgur.com/9LeWUTZ"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Component Diagram](https://i.imgur.com/9LeWUTZ.png)
