@@ -13,3 +13,21 @@ N/A
 **Meeting Summary**
 
 This was an after class meeting to discuss the presentation and who does what. Each member took two topics from the list of required topics. On the 12th we will present the powerpoint.
+
+***
+
+**Meeting Date**
+
+Mar 10, 2026
+
+**Duration**
+
+40 minutes
+
+**Absent**
+
+Dalton & Mathew
+
+**Meeting Summary**
+
+Discussed the details of implementation and started building out population manager and organism classes.
