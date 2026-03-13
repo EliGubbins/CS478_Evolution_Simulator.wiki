@@ -30,4 +30,4 @@ Dalton & Mathew
 
 **Meeting Summary**
 
-Discussed the details of implementation and started building out population manager and organism classes.
+Met on discord to build out the population manager and the classes associated.
