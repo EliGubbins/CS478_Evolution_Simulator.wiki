@@ -30,4 +30,4 @@ Dalton & Mathew
 
 **Meeting Summary**
 
-Met on discord to build out the population manager and the classes associated.
+Met on discord to build out the population manager and the classes associated. Next we are going to finish adding all the objects.
