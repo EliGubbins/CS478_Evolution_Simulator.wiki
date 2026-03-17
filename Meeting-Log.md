@@ -31,3 +31,37 @@ Dalton & Mathew
 **Meeting Summary**
 
 Met on discord to build out the population manager and the classes associated. Next we are going to finish adding all the objects.
+***
+
+**Meeting Date**
+
+Mar 10, 2026
+
+**Duration**
+
+90 minutes
+
+**Absent**
+
+Dalton & Mathew
+
+**Meeting Summary**
+
+Met on discord to build out the organisms, environment manager, and models. Next we will work on finishing the other functions.
+***
+
+**Meeting Date**
+
+Mar 10, 2026
+
+**Duration**
+
+15 minutes
+
+**Absent**
+
+Mathew
+
+**Meeting Summary**
+
+Met before class to discuss the project and finish up a few loose ends on the methods in the project.
