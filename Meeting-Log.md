@@ -35,7 +35,7 @@ Met on discord to build out the population manager and the classes associated. N
 
 **Meeting Date**
 
-Mar 10, 2026
+Mar 15, 2026
 
 **Duration**
 
@@ -52,7 +52,7 @@ Met on discord to build out the organisms, environment manager, and models. Next
 
 **Meeting Date**
 
-Mar 10, 2026
+Mar 17, 2026
 
 **Duration**
 
