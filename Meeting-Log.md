@@ -65,3 +65,20 @@ Mathew
 **Meeting Summary**
 
 Met before class to discuss the project and finish up a few loose ends on the methods in the project.
+***
+
+**Meeting Date**
+
+Mar 24, 2026
+
+**Duration**
+
+30 minutes
+
+**Absent**
+
+Mathew & Dalton
+
+**Meeting Summary**
+
+Met before class to put our code branches together and tweak parameter values.
