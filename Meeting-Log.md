@@ -82,3 +82,20 @@ Mathew & Dalton
 **Meeting Summary**
 
 Met before class to put our code branches together and tweak parameter values.
+***
+
+**Meeting Date**
+
+Apr 12, 2026
+
+**Duration**
+
+15 Minutes
+
+**Absent**
+
+Mathew
+
+**Meeting Summary**
+
+Met on discord to touch base on what we've been working on and what to work on next week.
