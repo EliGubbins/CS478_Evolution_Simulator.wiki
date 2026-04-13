@@ -86,6 +86,24 @@ Met before class to put our code branches together and tweak parameter values.
 
 **Meeting Date**
 
+Apr 1
+
+**Duration**
+
+40 minutes
+
+**Absent**
+
+N/A
+
+**Meeting Summary**
+
+Met on discord to talk about the demo phase and touch base on Phase 1 progress
+
+***
+
+**Meeting Date**
+
 Apr 12, 2026
 
 **Duration**
