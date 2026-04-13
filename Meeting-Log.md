@@ -86,7 +86,7 @@ Met before class to put our code branches together and tweak parameter values.
 
 **Meeting Date**
 
-Apr 1
+Apr 1, 2026
 
 **Duration**
 
